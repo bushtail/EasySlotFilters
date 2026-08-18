@@ -4,7 +4,7 @@ Less easy, more simple - as long as you can both read the example and understand
 
 ## Example
 
-```json
+```jsonc
 {
   "Filters": {
     // Set this to the item you want to modify slots for
